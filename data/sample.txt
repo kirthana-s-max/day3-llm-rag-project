@@ -1,0 +1,8 @@
+Artificial Intelligence (AI) is the simulation of human intelligence in machines.
+Machine Learning is a subset of AI that enables systems to learn from data.
+Deep Learning uses neural networks with many layers to learn complex patterns.
+Natural Language Processing (NLP) allows computers to understand human language.
+Computer Vision enables machines to interpret and understand visual information.
+Reinforcement Learning trains agents to make decisions through rewards and penalties.
+Large Language Models (LLMs) are trained on massive text data to generate human-like text.
+RAG stands for Retrieval Augmented Generation which combines search with LLM generation.
